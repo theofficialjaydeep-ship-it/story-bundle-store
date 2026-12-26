@@ -1,0 +1,654 @@
+<!doctype html><html lang="hi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Library — Story Bundle Store</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef1f8;color:#151b30}header{background:#151b30;color:#fff;padding:28px 18px;text-align:center}
+.wrap{max-width:1160px;margin:auto;padding:18px}input{width:100%;padding:14px;border-radius:12px;border:1.5px solid #ccc;font-size:17px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.fbtn{padding:9px 16px;border-radius:999px;border:1.5px solid #bbb;background:#fff;font-weight:700;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}.vcard{background:#fff;border-radius:16px;padding:12px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.thumb{position:relative;aspect-ratio:9/13;border-radius:12px;overflow:hidden;background:#222}.thumb img{width:100%;height:100%;object-fit:cover;filter:brightness(.75)}
+.ph{font-size:64px;text-align:center;padding-top:45%}.lock{position:absolute;inset:auto 0 0;background:rgba(0,0,0,.72);color:#ffc44d;text-align:center;padding:10px;font-weight:800}
+.lock span{display:block;font-size:13px;color:#fff}.vcard h3{font-size:16px;margin:10px 0 4px}.vcard p{color:#555;margin:0 0 10px;font-size:14px}
+.dl{width:100%;padding:11px;border:0;border-radius:10px;background:#d93a1e;color:#fff;font-weight:800;cursor:pointer}
+.cta{display:block;text-align:center;background:#0e7a4d;color:#fff;padding:16px;border-radius:14px;font-weight:800;text-decoration:none;margin:22px 0}
+.warn{background:#fdeeda;border:1px solid #e8a34c;padding:14px;border-radius:12px}</style></head><body>
+<header><h1>🎬 Video Library</h1><p>255 ready videos • Har pack ₹149 • Saare packs ₹1,249</p>
+<p>🔒 Access sirf payment verify hone ke baad milega — download private access se diya jayega.</p></header>
+<div class="wrap"><input id="q" placeholder="Video search karo…" oninput="search()">
+<div class="filters"><button class="fbtn" onclick="filt(this,'Business')">Business (15)</button><button class="fbtn" onclick="filt(this,'Pauranik')">Pauranik (15)</button><button class="fbtn" onclick="filt(this,'Love')">Love (15)</button><button class="fbtn" onclick="filt(this,'Sab')">Sab</button><button class="fbtn" onclick="filt(this,'AI-Cartoon')">AI-Cartoon</button><button class="fbtn" onclick="filt(this,'Cartoon-Kids')">Cartoon-Kids</button><button class="fbtn" onclick="filt(this,'Facts')">Facts</button><button class="fbtn" onclick="filt(this,'Funny')">Funny</button><button class="fbtn" onclick="filt(this,'Horror')">Horror</button><button class="fbtn" onclick="filt(this,'Horror Sample')">Horror Sample</button><button class="fbtn" onclick="filt(this,'Moral')">Moral</button><button class="fbtn" onclick="filt(this,'Motivation')">Motivation</button><button class="fbtn" onclick="filt(this,'Seru Bhai')">Seru Bhai</button><button class="fbtn" onclick="filt(this,'Suspense')">Suspense</button><button class="fbtn" onclick="filt(this,'Suspense Sample')">Suspense Sample</button></div><div class="grid" id="grid"><article class="vcard" data-cat="AI-Cartoon" data-title="उड़ने वाली चाय की केतली">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-1-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>उड़ने वाली चाय की केतली</h3><p>AI-Cartoon • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="रोबोट दोस्त मिट्ठू">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-2-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>रोबोट दोस्त मिट्ठू</h3><p>AI-Cartoon • 43.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="चाँद पर खोया पतंग">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-3-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चाँद पर खोया पतंग</h3><p>AI-Cartoon • 44.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="बोलने वाला पेड़ और खजाना">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-4-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बोलने वाला पेड़ और खजाना</h3><p>AI-Cartoon • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="समुद्र के नीचे स्कूल">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-5-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>समुद्र के नीचे स्कूल</h3><p>AI-Cartoon • 42.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="समय वाली साइकिल">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-6-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>समय वाली साइकिल</h3><p>AI-Cartoon • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="बादलों का मेला">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-7-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बादलों का मेला</h3><p>AI-Cartoon • 42.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="छोटा ड्रैगन, बड़ी हिम्मत">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-8-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>छोटा ड्रैगन, बड़ी हिम्मत</h3><p>AI-Cartoon • 41.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="जादुई जूते और दौड़">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-9-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जादुई जूते और दौड़</h3><p>AI-Cartoon • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="AI-Cartoon" data-title="अंतरिक्ष में खोया टिफिन">
+<div class="thumb"><img loading="lazy" src="covers/ai-cartoon-10-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अंतरिक्ष में खोया टिफिन</h3><p>AI-Cartoon • 43.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="छोटा खरगोश और धीरे धीरे जीत">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-16-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>छोटा खरगोश और धीरे धीरे जीत</h3><p>Cartoon-Kids • 46.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="ईमानदार चिड़िया मिट्ठू">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-17-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ईमानदार चिड़िया मिट्ठू</h3><p>Cartoon-Kids • 42.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="हाथी और छोटी चींटी की दोस्ती">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-18-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>हाथी और छोटी चींटी की दोस्ती</h3><p>Cartoon-Kids • 44.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="बंदर और टोपी वाला सबक">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-19-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बंदर और टोपी वाला सबक</h3><p>Cartoon-Kids • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="प्यासा कौआ और समझदारी">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-20-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>प्यासा कौआ और समझदारी</h3><p>Cartoon-Kids • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="छोटी मछली का साहस">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-21-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>छोटी मछली का साहस</h3><p>Cartoon-Kids • 43.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="पेड़ लगाने वाला भालू">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-22-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पेड़ लगाने वाला भालू</h3><p>Cartoon-Kids • 39.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="झूठ बोलने वाला भेड़िया बच्चा">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-23-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठ बोलने वाला भेड़िया बच्चा</h3><p>Cartoon-Kids • 41.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="बांटकर खाने वाली गिलहरी">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-24-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बांटकर खाने वाली गिलहरी</h3><p>Cartoon-Kids • 40.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Cartoon-Kids" data-title="समय पर उठने वाला मुर्गा">
+<div class="thumb"><img loading="lazy" src="covers/cartoon-kids-25-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>समय पर उठने वाला मुर्गा</h3><p>Cartoon-Kids • 38.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="ऑक्टोपस के तीन दिल">
+<div class="thumb"><img loading="lazy" src="covers/facts-1-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऑक्टोपस के तीन दिल</h3><p>Facts • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="केला बेरी है, स्ट्रॉबेरी नहीं">
+<div class="thumb"><img loading="lazy" src="covers/facts-2-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>केला बेरी है, स्ट्रॉबेरी नहीं</h3><p>Facts • 45.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="बर्फ पानी पर क्यों तैरती है">
+<div class="thumb"><img loading="lazy" src="covers/facts-3-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बर्फ पानी पर क्यों तैरती है</h3><p>Facts • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="शुक्र का दिन साल से लंबा">
+<div class="thumb"><img loading="lazy" src="covers/facts-4-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शुक्र का दिन साल से लंबा</h3><p>Facts • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="बिजली सूर्य की सतह से गर्म">
+<div class="thumb"><img loading="lazy" src="covers/facts-5-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बिजली सूर्य की सतह से गर्म</h3><p>Facts • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="शार्क पेड़ों से पुरानी">
+<div class="thumb"><img loading="lazy" src="covers/facts-6-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शार्क पेड़ों से पुरानी</h3><p>Facts • 44.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="ऑक्सफोर्ड अज़्टेक साम्राज्य से पुराना">
+<div class="thumb"><img loading="lazy" src="covers/facts-7-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऑक्सफोर्ड अज़्टेक साम्राज्य से पुराना</h3><p>Facts • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="चंद्रमा धीरे-धीरे दूर जा रहा है">
+<div class="thumb"><img loading="lazy" src="covers/facts-8-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चंद्रमा धीरे-धीरे दूर जा रहा है</h3><p>Facts • 48.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="एफिल टॉवर गर्मियों में ऊँचा">
+<div class="thumb"><img loading="lazy" src="covers/facts-9-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>एफिल टॉवर गर्मियों में ऊँचा</h3><p>Facts • 45.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="वॉम्बैट का घनाकार मल">
+<div class="thumb"><img loading="lazy" src="covers/facts-10-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>वॉम्बैट का घनाकार मल</h3><p>Facts • 46.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="स्कॉटलैंड का राष्ट्रीय पशु यूनिकॉर्न">
+<div class="thumb"><img loading="lazy" src="covers/facts-11-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>स्कॉटलैंड का राष्ट्रीय पशु यूनिकॉर्न</h3><p>Facts • 45.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="आवाज़ पानी में तेज़ चलती है">
+<div class="thumb"><img loading="lazy" src="covers/facts-12-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>आवाज़ पानी में तेज़ चलती है</h3><p>Facts • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="कोआला के उँगलियों के निशान">
+<div class="thumb"><img loading="lazy" src="covers/facts-13-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>कोआला के उँगलियों के निशान</h3><p>Facts • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="शहद लंबे समय तक खराब नहीं होता">
+<div class="thumb"><img loading="lazy" src="covers/facts-14-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शहद लंबे समय तक खराब नहीं होता</h3><p>Facts • 47.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Facts" data-title="जापान के चौदह हज़ार से ज़्यादा द्वीप">
+<div class="thumb"><img loading="lazy" src="covers/facts-15-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जापान के चौदह हज़ार से ज़्यादा द्वीप</h3><p>Facts • 49.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="पति की चाय वाली चाल">
+<div class="thumb"><img loading="lazy" src="covers/funny-1-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पति की चाय वाली चाल</h3><p>Funny • 48.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="मोबाइल का चार्जर गायब">
+<div class="thumb"><img loading="lazy" src="covers/funny-2-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मोबाइल का चार्जर गायब</h3><p>Funny • 43.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="दादी की स्मार्टफोन क्लास">
+<div class="thumb"><img loading="lazy" src="covers/funny-3-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>दादी की स्मार्टफोन क्लास</h3><p>Funny • 44.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="ऑफिस में बॉस की कुर्सी">
+<div class="thumb"><img loading="lazy" src="covers/funny-4-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऑफिस में बॉस की कुर्सी</h3><p>Funny • 40.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="जिम जाने का बहाना">
+<div class="thumb"><img loading="lazy" src="covers/funny-5-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जिम जाने का बहाना</h3><p>Funny • 44.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="पड़ोसी की बिल्ली और दूध">
+<div class="thumb"><img loading="lazy" src="covers/funny-6-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पड़ोसी की बिल्ली और दूध</h3><p>Funny • 38.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="परीक्षा में नकल वाली पर्ची">
+<div class="thumb"><img loading="lazy" src="covers/funny-7-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>परीक्षा में नकल वाली पर्ची</h3><p>Funny • 42.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="शादी में डांस का धमाका">
+<div class="thumb"><img loading="lazy" src="covers/funny-8-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शादी में डांस का धमाका</h3><p>Funny • 41.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="ऑनलाइन ऑर्डर का कमाल">
+<div class="thumb"><img loading="lazy" src="covers/funny-9-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऑनलाइन ऑर्डर का कमाल</h3><p>Funny • 42.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="पापा का रिमोट युद्ध">
+<div class="thumb"><img loading="lazy" src="covers/funny-10-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पापा का रिमोट युद्ध</h3><p>Funny • 41.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="नाई की दुकान का किस्सा">
+<div class="thumb"><img loading="lazy" src="covers/funny-11-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नाई की दुकान का किस्सा</h3><p>Funny • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="मेहमान और आखिरी मिठाई">
+<div class="thumb"><img loading="lazy" src="covers/funny-12-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मेहमान और आखिरी मिठाई</h3><p>Funny • 40.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="बस में सीट की लड़ाई">
+<div class="thumb"><img loading="lazy" src="covers/funny-13-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बस में सीट की लड़ाई</h3><p>Funny • 42.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="फ्रिज खोलने की आदत">
+<div class="thumb"><img loading="lazy" src="covers/funny-14-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>फ्रिज खोलने की आदत</h3><p>Funny • 41.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Funny" data-title="पड़ोसी की शादी का खाना">
+<div class="thumb"><img loading="lazy" src="covers/funny-15-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पड़ोसी की शादी का खाना</h3><p>Funny • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="aakhri local train">
+<div class="thumb"><img loading="lazy" src="covers/horror-1-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Aakhri Local Train</h3><p>Horror • 48.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="band kamra number 404">
+<div class="thumb"><img loading="lazy" src="covers/horror-2-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Band Kamra Number 404</h3><p>Horror • 46.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="maa ki awaaz">
+<div class="thumb"><img loading="lazy" src="covers/horror-3-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Maa Ki Awaaz</h3><p>Horror • 42.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="purana kuan">
+<div class="thumb"><img loading="lazy" src="covers/horror-4-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Purana Kuan</h3><p>Horror • 40.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="lift wala aadmi">
+<div class="thumb"><img loading="lazy" src="covers/horror-5-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Lift Wala Aadmi</h3><p>Horror • 43.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="aaina ulta tha">
+<div class="thumb"><img loading="lazy" src="covers/horror-6-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Aaina Ulta Tha</h3><p>Horror • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="baarish mein ladki">
+<div class="thumb"><img loading="lazy" src="covers/horror-7-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Baarish Mein Ladki</h3><p>Horror • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="phone par main hi tha">
+<div class="thumb"><img loading="lazy" src="covers/horror-8-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Phone Par Main Hi Tha</h3><p>Horror • 41.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="haveli ka jhoola">
+<div class="thumb"><img loading="lazy" src="covers/horror-9-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Haveli Ka Jhoola</h3><p>Horror • 44.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="last bus stop">
+<div class="thumb"><img loading="lazy" src="covers/horror-10-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Last Bus Stop</h3><p>Horror • 41.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="gudiya bol padi">
+<div class="thumb"><img loading="lazy" src="covers/horror-11-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Gudiya Bol Padi</h3><p>Horror • 43.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="shamshaan wali sadak">
+<div class="thumb"><img loading="lazy" src="covers/horror-12-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Shamshaan Wali Sadak</h3><p>Horror • 41.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="cctv mein teesra aadmi">
+<div class="thumb"><img loading="lazy" src="covers/horror-13-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>CCTV Mein Teesra Aadmi</h3><p>Horror • 45.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="tasveer mein badlaav">
+<div class="thumb"><img loading="lazy" src="covers/horror-14-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Tasveer Mein Badlaav</h3><p>Horror • 41.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror" data-title="neeche wala kamra">
+<div class="thumb"><img loading="lazy" src="covers/horror-15-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Neeche Wala Kamra</h3><p>Horror • 44.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="दादी की आखिरी रोटी">
+<div class="thumb"><img loading="lazy" src="covers/moral-11-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>दादी की आखिरी रोटी</h3><p>Moral • 40.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="पिता के पुराने जूते">
+<div class="thumb"><img loading="lazy" src="covers/moral-12-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पिता के पुराने जूते</h3><p>Moral • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="माँ की चुप्पी">
+<div class="thumb"><img loading="lazy" src="covers/moral-13-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>माँ की चुप्पी</h3><p>Moral • 41.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="भाई का हिस्सा">
+<div class="thumb"><img loading="lazy" src="covers/moral-14-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>भाई का हिस्सा</h3><p>Moral • 42.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="बहन की फीस">
+<div class="thumb"><img loading="lazy" src="covers/moral-15-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बहन की फीस</h3><p>Moral • 43.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="दादा की घड़ी">
+<div class="thumb"><img loading="lazy" src="covers/moral-16-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>दादा की घड़ी</h3><p>Moral • 41.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="पड़ोसी आंटी का टिफिन">
+<div class="thumb"><img loading="lazy" src="covers/moral-17-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पड़ोसी आंटी का टिफिन</h3><p>Moral • 40.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="बेटी का पहला वेतन">
+<div class="thumb"><img loading="lazy" src="covers/moral-18-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बेटी का पहला वेतन</h3><p>Moral • 40.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="झूठा बहाना और सच">
+<div class="thumb"><img loading="lazy" src="covers/moral-19-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठा बहाना और सच</h3><p>Moral • 41.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="बूढ़े पिता का कमरा">
+<div class="thumb"><img loading="lazy" src="covers/moral-20-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बूढ़े पिता का कमरा</h3><p>Moral • 42.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="माँ का पुराना दुपट्टा">
+<div class="thumb"><img loading="lazy" src="covers/moral-21-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>माँ का पुराना दुपट्टा</h3><p>Moral • 42.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="किसान पिता की सीख">
+<div class="thumb"><img loading="lazy" src="covers/moral-22-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>किसान पिता की सीख</h3><p>Moral • 42.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="छोटी बचत, बड़ा इलाज">
+<div class="thumb"><img loading="lazy" src="covers/moral-23-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>छोटी बचत, बड़ा इलाज</h3><p>Moral • 42.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="माफी वाला पत्र">
+<div class="thumb"><img loading="lazy" src="covers/moral-24-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>माफी वाला पत्र</h3><p>Moral • 42.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Moral" data-title="घर की आखिरी चाबी">
+<div class="thumb"><img loading="lazy" src="covers/moral-25-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>घर की आखिरी चाबी</h3><p>Moral • 43.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="छोटा कदम, बड़ी मंज़िल">
+<div class="thumb"><img loading="lazy" src="covers/motivation-16-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>छोटा कदम, बड़ी मंज़िल</h3><p>Motivation • 49.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="असफलता शिक्षक है">
+<div class="thumb"><img loading="lazy" src="covers/motivation-17-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>असफलता शिक्षक है</h3><p>Motivation • 45.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="समय सबसे बड़ी दौलत">
+<div class="thumb"><img loading="lazy" src="covers/motivation-18-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>समय सबसे बड़ी दौलत</h3><p>Motivation • 46.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="खुद पर विश्वास">
+<div class="thumb"><img loading="lazy" src="covers/motivation-19-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खुद पर विश्वास</h3><p>Motivation • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="मेहनत का कोई विकल्प नहीं">
+<div class="thumb"><img loading="lazy" src="covers/motivation-20-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मेहनत का कोई विकल्प नहीं</h3><p>Motivation • 44.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="तुलना छोड़ो, प्रगति देखो">
+<div class="thumb"><img loading="lazy" src="covers/motivation-21-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>तुलना छोड़ो, प्रगति देखो</h3><p>Motivation • 46.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="डर के आगे जीत">
+<div class="thumb"><img loading="lazy" src="covers/motivation-22-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>डर के आगे जीत</h3><p>Motivation • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="धैर्य का फल">
+<div class="thumb"><img loading="lazy" src="covers/motivation-23-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>धैर्य का फल</h3><p>Motivation • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="अनुशासन ही स्वतंत्रता है">
+<div class="thumb"><img loading="lazy" src="covers/motivation-24-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अनुशासन ही स्वतंत्रता है</h3><p>Motivation • 46.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Motivation" data-title="आज ही सही दिन है">
+<div class="thumb"><img loading="lazy" src="covers/motivation-25-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>आज ही सही दिन है</h3><p>Motivation • 46.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="band lifafa">
+<div class="thumb"><img loading="lazy" src="covers/suspense-16-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Band Lifafa</h3><p>Suspense • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="galat number">
+<div class="thumb"><img loading="lazy" src="covers/suspense-17-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Galat Number</h3><p>Suspense • 44.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="aakhri gawah">
+<div class="thumb"><img loading="lazy" src="covers/suspense-18-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Aakhri Gawah</h3><p>Suspense • 43.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="band dabba">
+<div class="thumb"><img loading="lazy" src="covers/suspense-19-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Band Dabba</h3><p>Suspense • 48.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="doosra main">
+<div class="thumb"><img loading="lazy" src="covers/suspense-20-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Doosra Main</h3><p>Suspense • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="train ka aakhri dibba">
+<div class="thumb"><img loading="lazy" src="covers/suspense-21-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Train Ka Aakhri Dibba</h3><p>Suspense • 45.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="password 1947">
+<div class="thumb"><img loading="lazy" src="covers/suspense-22-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Password 1947</h3><p>Suspense • 41.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="gaon ka mela">
+<div class="thumb"><img loading="lazy" src="covers/suspense-23-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Gaon Ka Mela</h3><p>Suspense • 46.3 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="roommate">
+<div class="thumb"><img loading="lazy" src="covers/suspense-24-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Roommate</h3><p>Suspense • 43.7 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense" data-title="aakhri message">
+<div class="thumb"><img loading="lazy" src="covers/suspense-25-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Aakhri Message</h3><p>Suspense • 47.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गायब ताज का रहस्य">
+<div class="thumb"><img loading="lazy" src="covers/seru-001-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गायब ताज का रहस्य</h3><p>Seru Bhai • 51.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नदी पर टूटा पुल">
+<div class="thumb"><img loading="lazy" src="covers/seru-002-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नदी पर टूटा पुल</h3><p>Seru Bhai • 52.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झूठा शेर">
+<div class="thumb"><img loading="lazy" src="covers/seru-003-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठा शेर</h3><p>Seru Bhai • 46.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गुमशुदा खरगोश">
+<div class="thumb"><img loading="lazy" src="covers/seru-004-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गुमशुदा खरगोश</h3><p>Seru Bhai • 49.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="आग वाला जंगल">
+<div class="thumb"><img loading="lazy" src="covers/seru-005-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>आग वाला जंगल</h3><p>Seru Bhai • 48.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चोरी हुए आम">
+<div class="thumb"><img loading="lazy" src="covers/seru-006-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चोरी हुए आम</h3><p>Seru Bhai • 48.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीमार हाथी">
+<div class="thumb"><img loading="lazy" src="covers/seru-007-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीमार हाथी</h3><p>Seru Bhai • 49.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="धोखेबाज तोता">
+<div class="thumb"><img loading="lazy" src="covers/seru-008-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>धोखेबाज तोता</h3><p>Seru Bhai • 48.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="सूखा तालाब">
+<div class="thumb"><img loading="lazy" src="covers/seru-009-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>सूखा तालाब</h3><p>Seru Bhai • 46.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="रेस में धोखा">
+<div class="thumb"><img loading="lazy" src="covers/seru-010-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>रेस में धोखा</h3><p>Seru Bhai • 47.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गिरा हुआ घोंसला">
+<div class="thumb"><img loading="lazy" src="covers/seru-011-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गिरा हुआ घोंसला</h3><p>Seru Bhai • 48.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बंद दरवाजा">
+<div class="thumb"><img loading="lazy" src="covers/seru-012-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बंद दरवाजा</h3><p>Seru Bhai • 45.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झगड़ालू बंदर">
+<div class="thumb"><img loading="lazy" src="covers/seru-013-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झगड़ालू बंदर</h3><p>Seru Bhai • 47.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="रात का डरावना शोर">
+<div class="thumb"><img loading="lazy" src="covers/seru-014-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>रात का डरावना शोर</h3><p>Seru Bhai • 51.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोया हुआ चश्मा">
+<div class="thumb"><img loading="lazy" src="covers/seru-015-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोया हुआ चश्मा</h3><p>Seru Bhai • 47.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="मेले की टिकट">
+<div class="thumb"><img loading="lazy" src="covers/seru-016-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मेले की टिकट</h3><p>Seru Bhai • 47.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गंदा पानी">
+<div class="thumb"><img loading="lazy" src="covers/seru-017-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गंदा पानी</h3><p>Seru Bhai • 47.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="फंसी हुई गाड़ी">
+<div class="thumb"><img loading="lazy" src="covers/seru-018-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>फंसी हुई गाड़ी</h3><p>Seru Bhai • 47.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झूठी खबर">
+<div class="thumb"><img loading="lazy" src="covers/seru-019-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठी खबर</h3><p>Seru Bhai • 47.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटा हुआ झूला">
+<div class="thumb"><img loading="lazy" src="covers/seru-020-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटा हुआ झूला</h3><p>Seru Bhai • 47.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चालाक बिल्ली">
+<div class="thumb"><img loading="lazy" src="covers/seru-021-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चालाक बिल्ली</h3><p>Seru Bhai • 49.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बारिश में छाता">
+<div class="thumb"><img loading="lazy" src="covers/seru-022-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बारिश में छाता</h3><p>Seru Bhai • 46.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोई हुई घंटी">
+<div class="thumb"><img loading="lazy" src="covers/seru-023-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोई हुई घंटी</h3><p>Seru Bhai • 48.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीजों की चोरी">
+<div class="thumb"><img loading="lazy" src="covers/seru-024-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीजों की चोरी</h3><p>Seru Bhai • 48.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="ऊंचा पेड़">
+<div class="thumb"><img loading="lazy" src="covers/seru-025-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऊंचा पेड़</h3><p>Seru Bhai • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="मिठाई की दुकान">
+<div class="thumb"><img loading="lazy" src="covers/seru-026-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मिठाई की दुकान</h3><p>Seru Bhai • 47.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नकली डॉक्टर">
+<div class="thumb"><img loading="lazy" src="covers/seru-027-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नकली डॉक्टर</h3><p>Seru Bhai • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="सड़क पर पत्थर">
+<div class="thumb"><img loading="lazy" src="covers/seru-028-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>सड़क पर पत्थर</h3><p>Seru Bhai • 47.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गुम हुआ पत्र">
+<div class="thumb"><img loading="lazy" src="covers/seru-029-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गुम हुआ पत्र</h3><p>Seru Bhai • 45.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="भूखा भेड़िया">
+<div class="thumb"><img loading="lazy" src="covers/seru-030-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>भूखा भेड़िया</h3><p>Seru Bhai • 47.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटी बाड़">
+<div class="thumb"><img loading="lazy" src="covers/seru-031-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटी बाड़</h3><p>Seru Bhai • 46.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="अंधेरी गुफा">
+<div class="thumb"><img loading="lazy" src="covers/seru-032-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अंधेरी गुफा</h3><p>Seru Bhai • 47.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="लालची सियार">
+<div class="thumb"><img loading="lazy" src="covers/seru-033-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>लालची सियार</h3><p>Seru Bhai • 45.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="स्कूल की घंटी">
+<div class="thumb"><img loading="lazy" src="covers/seru-034-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>स्कूल की घंटी</h3><p>Seru Bhai • 49.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नदी में फंसी मछली">
+<div class="thumb"><img loading="lazy" src="covers/seru-035-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नदी में फंसी मछली</h3><p>Seru Bhai • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झूठा अलार्म">
+<div class="thumb"><img loading="lazy" src="covers/seru-036-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठा अलार्म</h3><p>Seru Bhai • 50.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोया खिलौना">
+<div class="thumb"><img loading="lazy" src="covers/seru-037-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोया खिलौना</h3><p>Seru Bhai • 44.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बाढ़ का पानी">
+<div class="thumb"><img loading="lazy" src="covers/seru-038-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बाढ़ का पानी</h3><p>Seru Bhai • 46.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चोरी का इल्जाम">
+<div class="thumb"><img loading="lazy" src="covers/seru-039-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चोरी का इल्जाम</h3><p>Seru Bhai • 46.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="पेड़ काटने वाला">
+<div class="thumb"><img loading="lazy" src="covers/seru-040-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पेड़ काटने वाला</h3><p>Seru Bhai • 45.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गर्मी में छाया">
+<div class="thumb"><img loading="lazy" src="covers/seru-041-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गर्मी में छाया</h3><p>Seru Bhai • 46.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटा बांध">
+<div class="thumb"><img loading="lazy" src="covers/seru-042-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटा बांध</h3><p>Seru Bhai • 43.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="शरारती लंगूर">
+<div class="thumb"><img loading="lazy" src="covers/seru-043-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शरारती लंगूर</h3><p>Seru Bhai • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खाली कुआं">
+<div class="thumb"><img loading="lazy" src="covers/seru-044-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खाली कुआं</h3><p>Seru Bhai • 45.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीमार चिड़िया">
+<div class="thumb"><img loading="lazy" src="covers/seru-045-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीमार चिड़िया</h3><p>Seru Bhai • 46.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="रास्ता भटका हिरण">
+<div class="thumb"><img loading="lazy" src="covers/seru-046-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>रास्ता भटका हिरण</h3><p>Seru Bhai • 44.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="मेले में जेबकतरा">
+<div class="thumb"><img loading="lazy" src="covers/seru-047-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मेले में जेबकतरा</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटी नाव">
+<div class="thumb"><img loading="lazy" src="covers/seru-048-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटी नाव</h3><p>Seru Bhai • 44.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="अहंकारी मोर">
+<div class="thumb"><img loading="lazy" src="covers/seru-049-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अहंकारी मोर</h3><p>Seru Bhai • 49.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोई चाबी">
+<div class="thumb"><img loading="lazy" src="covers/seru-050-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोई चाबी</h3><p>Seru Bhai • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="जंगल की सफाई">
+<div class="thumb"><img loading="lazy" src="covers/seru-051-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जंगल की सफाई</h3><p>Seru Bhai • 45.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झगड़ा पानी पर">
+<div class="thumb"><img loading="lazy" src="covers/seru-052-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झगड़ा पानी पर</h3><p>Seru Bhai • 44.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="फंसा हुआ बैल">
+<div class="thumb"><img loading="lazy" src="covers/seru-053-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>फंसा हुआ बैल</h3><p>Seru Bhai • 44.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नकली सोना">
+<div class="thumb"><img loading="lazy" src="covers/seru-054-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नकली सोना</h3><p>Seru Bhai • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बच्चों की पाठशाला">
+<div class="thumb"><img loading="lazy" src="covers/seru-055-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बच्चों की पाठशाला</h3><p>Seru Bhai • 44.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="रात में रोशनी">
+<div class="thumb"><img loading="lazy" src="covers/seru-056-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>रात में रोशनी</h3><p>Seru Bhai • 45.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चालाक कौआ">
+<div class="thumb"><img loading="lazy" src="covers/seru-057-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चालाक कौआ</h3><p>Seru Bhai • 47.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="भूखे बच्चे">
+<div class="thumb"><img loading="lazy" src="covers/seru-058-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>भूखे बच्चे</h3><p>Seru Bhai • 43.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटा पुल फिर">
+<div class="thumb"><img loading="lazy" src="covers/seru-059-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटा पुल फिर</h3><p>Seru Bhai • 44.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="शोर मचाता ढोल">
+<div class="thumb"><img loading="lazy" src="covers/seru-060-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>शोर मचाता ढोल</h3><p>Seru Bhai • 45.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोया बच्चा मेला">
+<div class="thumb"><img loading="lazy" src="covers/seru-061-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोया बच्चा मेला</h3><p>Seru Bhai • 43.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गंदगी फैलाता सूअर">
+<div class="thumb"><img loading="lazy" src="covers/seru-062-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गंदगी फैलाता सूअर</h3><p>Seru Bhai • 43.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीज बोने का दिन">
+<div class="thumb"><img loading="lazy" src="covers/seru-063-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीज बोने का दिन</h3><p>Seru Bhai • 45.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झूठी तारीफ">
+<div class="thumb"><img loading="lazy" src="covers/seru-064-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठी तारीफ</h3><p>Seru Bhai • 46.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="पानी की टंकी">
+<div class="thumb"><img loading="lazy" src="covers/seru-065-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पानी की टंकी</h3><p>Seru Bhai • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="अंधा मोड़">
+<div class="thumb"><img loading="lazy" src="covers/seru-066-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अंधा मोड़</h3><p>Seru Bhai • 44.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खराब खाना">
+<div class="thumb"><img loading="lazy" src="covers/seru-067-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खराब खाना</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="दोस्ती की परीक्षा">
+<div class="thumb"><img loading="lazy" src="covers/seru-068-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>दोस्ती की परीक्षा</h3><p>Seru Bhai • 46.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="ऊंची आवाज">
+<div class="thumb"><img loading="lazy" src="covers/seru-069-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>ऊंची आवाज</h3><p>Seru Bhai • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="फंसी पतंग">
+<div class="thumb"><img loading="lazy" src="covers/seru-070-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>फंसी पतंग</h3><p>Seru Bhai • 46.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गुमशुदा दवाई">
+<div class="thumb"><img loading="lazy" src="covers/seru-071-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गुमशुदा दवाई</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नदी किनारे कचरा">
+<div class="thumb"><img loading="lazy" src="covers/seru-072-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नदी किनारे कचरा</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झगड़ालू पड़ोसी">
+<div class="thumb"><img loading="lazy" src="covers/seru-073-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झगड़ालू पड़ोसी</h3><p>Seru Bhai • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीमार बछड़ा">
+<div class="thumb"><img loading="lazy" src="covers/seru-074-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीमार बछड़ा</h3><p>Seru Bhai • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चोरी हुई साइकिल">
+<div class="thumb"><img loading="lazy" src="covers/seru-075-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चोरी हुई साइकिल</h3><p>Seru Bhai • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="तेज हवा">
+<div class="thumb"><img loading="lazy" src="covers/seru-076-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>तेज हवा</h3><p>Seru Bhai • 41.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खाली पेट मजदूर">
+<div class="thumb"><img loading="lazy" src="covers/seru-077-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खाली पेट मजदूर</h3><p>Seru Bhai • 42.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नकली टिकट">
+<div class="thumb"><img loading="lazy" src="covers/seru-078-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नकली टिकट</h3><p>Seru Bhai • 45.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="पेड़ पर सांप का डर">
+<div class="thumb"><img loading="lazy" src="covers/seru-079-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>पेड़ पर सांप का डर</h3><p>Seru Bhai • 46.5 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटी सीढ़ी">
+<div class="thumb"><img loading="lazy" src="covers/seru-080-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटी सीढ़ी</h3><p>Seru Bhai • 43.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोया हुआ बटुआ">
+<div class="thumb"><img loading="lazy" src="covers/seru-081-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोया हुआ बटुआ</h3><p>Seru Bhai • 46.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="जंगल में खेल दिवस">
+<div class="thumb"><img loading="lazy" src="covers/seru-082-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जंगल में खेल दिवस</h3><p>Seru Bhai • 45.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बारिश का पानी घर में">
+<div class="thumb"><img loading="lazy" src="covers/seru-083-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बारिश का पानी घर में</h3><p>Seru Bhai • 43.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झूठा वादा">
+<div class="thumb"><img loading="lazy" src="covers/seru-084-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झूठा वादा</h3><p>Seru Bhai • 44.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बीमार मां">
+<div class="thumb"><img loading="lazy" src="covers/seru-085-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बीमार मां</h3><p>Seru Bhai • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="गंदा कुआं">
+<div class="thumb"><img loading="lazy" src="covers/seru-086-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>गंदा कुआं</h3><p>Seru Bhai • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चालाक व्यापारी">
+<div class="thumb"><img loading="lazy" src="covers/seru-087-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चालाक व्यापारी</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="अंधेरे में चोर">
+<div class="thumb"><img loading="lazy" src="covers/seru-088-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>अंधेरे में चोर</h3><p>Seru Bhai • 43.6 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="फंसा हुआ ट्रक">
+<div class="thumb"><img loading="lazy" src="covers/seru-089-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>फंसा हुआ ट्रक</h3><p>Seru Bhai • 43.0 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="खोई हुई किताब">
+<div class="thumb"><img loading="lazy" src="covers/seru-090-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>खोई हुई किताब</h3><p>Seru Bhai • 41.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="झगड़ा खेल में">
+<div class="thumb"><img loading="lazy" src="covers/seru-091-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>झगड़ा खेल में</h3><p>Seru Bhai • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="सूखी नदी">
+<div class="thumb"><img loading="lazy" src="covers/seru-092-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>सूखी नदी</h3><p>Seru Bhai • 44.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नकली खबर फिर">
+<div class="thumb"><img loading="lazy" src="covers/seru-093-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नकली खबर फिर</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="बुजुर्ग की लाठी">
+<div class="thumb"><img loading="lazy" src="covers/seru-094-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>बुजुर्ग की लाठी</h3><p>Seru Bhai • 42.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="मेले की रोशनी">
+<div class="thumb"><img loading="lazy" src="covers/seru-095-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>मेले की रोशनी</h3><p>Seru Bhai • 43.4 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="चोरी का खाना">
+<div class="thumb"><img loading="lazy" src="covers/seru-096-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>चोरी का खाना</h3><p>Seru Bhai • 46.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="टूटा गेट">
+<div class="thumb"><img loading="lazy" src="covers/seru-097-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>टूटा गेट</h3><p>Seru Bhai • 45.9 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="दोस्त की गलती">
+<div class="thumb"><img loading="lazy" src="covers/seru-098-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>दोस्त की गलती</h3><p>Seru Bhai • 44.2 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="जंगल का राजा कौन">
+<div class="thumb"><img loading="lazy" src="covers/seru-099-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>जंगल का राजा कौन</h3><p>Seru Bhai • 44.1 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Seru Bhai" data-title="नया साल का संकल्प">
+<div class="thumb"><img loading="lazy" src="covers/seru-100-cover.jpg" alt=""><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>नया साल का संकल्प</h3><p>Seru Bhai • 47.8 sec</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror Sample" data-title="horror sample video 1">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Horror Sample Video 1</h3><p>Horror Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense Sample" data-title="suspense sample video 1">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Suspense Sample Video 1</h3><p>Suspense Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror Sample" data-title="horror sample video 2">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Horror Sample Video 2</h3><p>Horror Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense Sample" data-title="suspense sample video 2">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Suspense Sample Video 2</h3><p>Suspense Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror Sample" data-title="horror sample video 3">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Horror Sample Video 3</h3><p>Horror Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense Sample" data-title="suspense sample video 3">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Suspense Sample Video 3</h3><p>Suspense Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror Sample" data-title="horror sample video 4">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Horror Sample Video 4</h3><p>Horror Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense Sample" data-title="suspense sample video 4">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Suspense Sample Video 4</h3><p>Suspense Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Horror Sample" data-title="horror sample video 5">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Horror Sample Video 5</h3><p>Horror Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Suspense Sample" data-title="suspense sample video 5">
+<div class="thumb"><div class="ph">🎬</div><div class="lock">🔒<span>Payment ke baad access</span></div></div>
+<h3>Suspense Sample Video 5</h3><p>Suspense Sample</p>
+<button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="पहली बारिश वाली चाय"><div class="thumb"><img src="covers/love-1-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>पहली बारिश वाली चाय</h3><p>Love • 50.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="स्टेशन पर छूटी हुई किताब"><div class="thumb"><img src="covers/love-2-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>स्टेशन पर छूटी हुई किताब</h3><p>Love • 51.1s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="पुरानी डायरी का आखिरी पन्ना"><div class="thumb"><img src="covers/love-3-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>पुरानी डायरी का आखिरी पन्ना</h3><p>Love • 48.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="बस स्टॉप वाली मुस्कान"><div class="thumb"><img src="covers/love-4-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>बस स्टॉप वाली मुस्कान</h3><p>Love • 48.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="दादी के घर वाली लड़की"><div class="thumb"><img src="covers/love-5-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>दादी के घर वाली लड़की</h3><p>Love • 49.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="एक गलत नंबर, सही दिल"><div class="thumb"><img src="covers/love-6-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>एक गलत नंबर, सही दिल</h3><p>Love • 48.4s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="मेले में मिला झुमका"><div class="thumb"><img src="covers/love-7-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>मेले में मिला झुमका</h3><p>Love • 53.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="सुबह की पहली मेट्रो"><div class="thumb"><img src="covers/love-8-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>सुबह की पहली मेट्रो</h3><p>Love • 51.1s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="पड़ोस वाली खिड़की"><div class="thumb"><img src="covers/love-9-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>पड़ोस वाली खिड़की</h3><p>Love • 50.3s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="साल भर बाद वही कैफ़े"><div class="thumb"><img src="covers/love-10-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>साल भर बाद वही कैफ़े</h3><p>Love • 49.8s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="चिट्ठी जो कभी भेजी नहीं"><div class="thumb"><img src="covers/love-11-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>चिट्ठी जो कभी भेजी नहीं</h3><p>Love • 49.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="बारिश में एक छाता"><div class="thumb"><img src="covers/love-12-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>बारिश में एक छाता</h3><p>Love • 47.9s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="गाँव की शाम और शहर का लड़का"><div class="thumb"><img src="covers/love-13-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>गाँव की शाम और शहर का लड़का</h3><p>Love • 51.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="लाइब्रेरी की आखिरी सीट"><div class="thumb"><img src="covers/love-14-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>लाइब्रेरी की आखिरी सीट</h3><p>Love • 51.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Love" data-title="होली के रंग में तेरा नाम"><div class="thumb"><img src="covers/love-15-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>होली के रंग में तेरा नाम</h3><p>Love • 48.0s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="ध्रुव तारा: अटल संकल्प की कथा"><div class="thumb"><img src="covers/pauranik-1-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>ध्रुव तारा: अटल संकल्प की कथा</h3><p>Pauranik • 48.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="प्रह्लाद: भक्ति जो आग में भी न जली"><div class="thumb"><img src="covers/pauranik-2-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>प्रह्लाद: भक्ति जो आग में भी न जली</h3><p>Pauranik • 49.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="सावित्री: प्रेम जिसने यमराज को रोका"><div class="thumb"><img src="covers/pauranik-3-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>सावित्री: प्रेम जिसने यमराज को रोका</h3><p>Pauranik • 46.3s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="नचिकेता: मृत्यु से सीखा सत्य"><div class="thumb"><img src="covers/pauranik-4-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>नचिकेता: मृत्यु से सीखा सत्य</h3><p>Pauranik • 47.4s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="शबरी: प्रतीक्षा का मीठा फल"><div class="thumb"><img src="covers/pauranik-5-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>शबरी: प्रतीक्षा का मीठा फल</h3><p>Pauranik • 45.9s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="सुदामा: मित्रता जो राजमहल तक गई"><div class="thumb"><img src="covers/pauranik-6-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>सुदामा: मित्रता जो राजमहल तक गई</h3><p>Pauranik • 45.3s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="हनुमान: संजीवनी की उड़ान"><div class="thumb"><img src="covers/pauranik-7-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>हनुमान: संजीवनी की उड़ान</h3><p>Pauranik • 42.9s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="गजेंद्र: पुकार जो वैकुंठ तक गई"><div class="thumb"><img src="covers/pauranik-8-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>गजेंद्र: पुकार जो वैकुंठ तक गई</h3><p>Pauranik • 45.9s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="मार्कण्डेय: मृत्यु को हराने वाला बालक"><div class="thumb"><img src="covers/pauranik-9-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>मार्कण्डेय: मृत्यु को हराने वाला बालक</h3><p>Pauranik • 46.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="हरिश्चंद्र: सत्य के लिए सब कुछ"><div class="thumb"><img src="covers/pauranik-10-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>हरिश्चंद्र: सत्य के लिए सब कुछ</h3><p>Pauranik • 45.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="श्रवण कुमार: माता-पिता की सेवा"><div class="thumb"><img src="covers/pauranik-11-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>श्रवण कुमार: माता-पिता की सेवा</h3><p>Pauranik • 45.1s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="मत्स्य अवतार: प्रलय में नाव"><div class="thumb"><img src="covers/pauranik-12-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>मत्स्य अवतार: प्रलय में नाव</h3><p>Pauranik • 46.0s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="कूर्म अवतार: समुद्र मंथन की नींव"><div class="thumb"><img src="covers/pauranik-13-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>कूर्म अवतार: समुद्र मंथन की नींव</h3><p>Pauranik • 46.0s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="दधीचि: हड्डियों का दान"><div class="thumb"><img src="covers/pauranik-14-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>दधीचि: हड्डियों का दान</h3><p>Pauranik • 45.8s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Pauranik" data-title="गोवर्धन: छोटी उंगली, बड़ा सहारा"><div class="thumb"><img src="covers/pauranik-15-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>गोवर्धन: छोटी उंगली, बड़ा सहारा</h3><p>Pauranik • 42.8s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="chhoti dukan, badi soch"><div class="thumb"><img src="covers/business-1-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Chhoti Dukan, Badi Soch</h3><p>Business • 47.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="pehle 10 grahak se seekho"><div class="thumb"><img src="covers/business-2-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Pehle 10 Grahak Se Seekho</h3><p>Business • 43.0s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="rate nahi, bharosa becho"><div class="thumb"><img src="covers/business-3-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Rate Nahi, Bharosa Becho</h3><p>Business • 45.9s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="roz ek post, roz ek kadam"><div class="thumb"><img src="covers/business-4-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Roz Ek Post, Roz Ek Kadam</h3><p>Business • 45.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="kharcha likho, munafa samjho"><div class="thumb"><img src="covers/business-5-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Kharcha Likho, Munafa Samjho</h3><p>Business • 43.6s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="packing bhi product hai"><div class="thumb"><img src="covers/business-6-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Packing Bhi Product Hai</h3><p>Business • 46.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="whatsapp order asaan banao"><div class="thumb"><img src="covers/business-7-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>WhatsApp Order Asaan Banao</h3><p>Business • 44.3s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="galti ho to maafi maango"><div class="thumb"><img src="covers/business-8-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Galti Ho To Maafi Maango</h3><p>Business • 45.1s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="ek product, ek samasya"><div class="thumb"><img src="covers/business-9-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Ek Product, Ek Samasya</h3><p>Business • 41.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="safai hi pehla vigyapan hai"><div class="thumb"><img src="covers/business-10-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Safai Hi Pehla Vigyapan Hai</h3><p>Business • 45.3s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="creator ke pehle 100 video"><div class="thumb"><img src="covers/business-11-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Creator Ke Pehle 100 Video</h3><p>Business • 44.1s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="copy nahi, apni pehchan"><div class="thumb"><img src="covers/business-12-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Copy Nahi, Apni Pehchan</h3><p>Business • 42.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="offer soch samajh kar do"><div class="thumb"><img src="covers/business-13-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Offer Soch Samajh Kar Do</h3><p>Business • 42.7s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="team ko kaam sikhao"><div class="thumb"><img src="covers/business-14-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Team Ko Kaam Sikhao</h3><p>Business • 41.2s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article><article class="vcard" data-cat="Business" data-title="har hafte ek sudhaar"><div class="thumb"><img src="covers/business-15-cover.jpg" loading="lazy"><div class="lock">🔒<span>Payment ke baad access</span></div></div><h3>Har Hafte Ek Sudhaar</h3><p>Business • 43.8s</p><button class="dl" onclick="locked()">▶ Play / Download</button></article></div>
+<a class="cta" href="index.html">🛒 Pack kharido — UPI se direct payment karo</a>
+<a class="cta" style="background:#229ed9" href="https://t.me/story_bundle_store">✈️ Telegram @story_bundle_store — payment screenshot bhejo, access pao</a>
+<p class="warn">⚠️ Same ready video seedha post karne par Meta/YouTube reused/unoriginal content bolkar reach/monetization rok sakta hai. Apni voice/edit add karke original banao. Earning ki koi guarantee nahi hai.</p>
+</div><script>
+function locked(){alert('🔒 Ye video locked hai. Pehle pack kharido, UPI payment karo, screenshot Telegram @story_bundle_store par bhejo — payment verify hote hi download access milega.');}
+function filt(b,c){document.querySelectorAll('.vcard').forEach(x=>x.style.display=(c=='Sab'||x.dataset.cat==c)?'':'none');}
+function search(){let q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.vcard').forEach(x=>x.style.display=x.dataset.title.includes(q)?'':'none');}
+</script></body></html>
